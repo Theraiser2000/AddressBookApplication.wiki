@@ -23,7 +23,7 @@ While most algorithms are O(n) (loading, adding, removing, and searching), the s
 ```diff
 + Section B: JavaDoc URL: 
 ```
-Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described --not just listed.
+https://github.com/Theraiser2000/AddressBookApplication/tree/master/Project%201%20JavaDoc
 
 ```diff
 + Section C: UML/Design: 
