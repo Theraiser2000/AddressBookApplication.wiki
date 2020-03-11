@@ -45,4 +45,4 @@ Incomplete. (Not sure what to post?)
 ```diff
 + Section F:
 ```
-Incomplete. Did not create youtube video demonstrating project.
+https://www.youtube.com/watch?v=8TTqZOfssaM
