@@ -38,11 +38,11 @@ https://github.com/Theraiser2000/AddressBookApplication/tree/master/Project%201%
 https://github.com/Theraiser2000/AddressBookApplication/blob/master/Project%201%20Output.docx
 
 ```diff
-+ Section E: (Unfinished)
++ Section E:
 ```
-Commit History Screen shows showing the GitHub repository commits, Show Code tree
+Incomplete. (Not sure what to post?)
 
 ```diff
-+ Section F: (Unfinished)
++ Section F:
 ```
-Demonstrate Project, Create YouTUBE video and give link in this section
+Incomplete. Did not create youtube video demonstrating project.
