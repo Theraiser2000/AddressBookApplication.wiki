@@ -1,8 +1,5 @@
 ```diff
 + Section A: Description
-```
-
-```diff
 + A.1)State of System: 
 ```
 All asked pieces of code are fully functional. Load from file is fully functional, adding to the AddressBook is fully functional, removing from AddressBook is fully functional, searching AddressBook is fully functional, Display in alphabetical order sorts the AddressBook and is fully functional, and the application will quit when the quit option is selected. The only lacking section would be the error handling, which is minimal.
@@ -26,22 +23,16 @@ While most algorithms are O(n) (loading, adding, removing, and searching), the s
 https://github.com/Theraiser2000/AddressBookApplication/tree/master/Project%201%20JavaDoc
 
 ```diff
-+ Section C: UML/Design: 
-```
-```diff
++ Section C: UML/Design:
 + C.1) UML Class Hierarchy Diagram: 
 ```
-showing Hierarchy and Cardinality and Object Associations for this project.
+(Incomplete)
 
 ```diff
 + Section D: Working Screenshots: 
-```
-screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
-
-```diff
 + D.1) Work Instance 1: 
 ```
-Read in entries from database followed by listing. The database must contain a minimum of 5 addresses. Place screenshots of database table and output shown in GUI of program here.
+https://github.com/Theraiser2000/AddressBookApplication/blob/master/Output%201.docx
 
 ```diff
 + D.2) Work Instance 2: 
