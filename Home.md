@@ -40,7 +40,8 @@ https://github.com/Theraiser2000/AddressBookApplication/blob/master/Project%201%
 ```diff
 + Section E:
 ```
-Incomplete. (Not sure what to post?)
+https://github.com/Theraiser2000/AddressBookApplication/blob/master/CommitHistory.PNG
+I'm not sure if this is what is supposed to be shown in terms of screenshots, or where to find the "code tree". Will ask through Zoom about it later.
 
 ```diff
 + Section F:
