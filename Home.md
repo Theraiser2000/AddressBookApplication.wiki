@@ -31,28 +31,11 @@ https://github.com/Theraiser2000/AddressBookApplication/tree/master/Project%201%
 ```diff
 + Section D: Working Screenshots: 
 + D.1) Work Instance 1: 
-```
-https://github.com/Theraiser2000/AddressBookApplication/blob/master/Output%201.docx
-
-```diff
 + D.2) Work Instance 2: 
-```
-immediately following D.1 do an addition of new AddressEntry object followed by a listing
-Show result in ADRESSBOOKENTRY database table.
-Place screenshots of UPDATED (has a new entry) database table AND output shown in GUI of program here.
-
-```diff
 + D.3) Work Intsance 3: 
-```
-immediately folllowing D.2 do a removal of a entry followed by a listing
-Place screenshots of UPDATED (has removed an entry) ADDRESSBOOKENTRY database table AND output shown in GUI of program here.
-
-```diff
 + D.4) Work Instance 4: 
 ```
-immediately followin D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
-Place screenshots of each find here.
-
+https://github.com/Theraiser2000/AddressBookApplication/blob/master/Project%201%20Output.docx
 
 ```diff
 + Section E: (Unfinished)
