@@ -26,7 +26,7 @@ https://github.com/Theraiser2000/AddressBookApplication/tree/master/Project%201%
 + Section C: UML/Design:
 + C.1) UML Class Hierarchy Diagram: 
 ```
-(Incomplete)
+Incomplete. Did not create UML diagram.
 
 ```diff
 + Section D: Working Screenshots: 
