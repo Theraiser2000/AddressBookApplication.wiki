@@ -1,17 +1,24 @@
 ```diff
 + Section A: Description
 ```
-Give a detailed description of how your system works including:
 
 ```diff
 + A.1)State of System: 
 ```
-A description of what parts are or are not working ---give details. If your system is NOT working and you do not show screenshots of how it is failing and show you have through screen shots tried to insert breakpoints and done debugging you will have points taken off.
+All asked pieces of code are fully functional. Load from file is fully functional, adding to the AddressBook is fully functional, removing from AddressBook is fully functional, searching AddressBook is fully functional, Display in alphabetical order sorts the AddressBook and is fully functional, and the application will quit when the quit option is selected. The only lacking section would be the error handling, which is minimal.
 
 ```diff
 + A.2)List of Classes: 
 ```
-With brief desciption of purpose, discuss any data structures/algorithms used their efficiency in relation to the main operations of our menu - loading, addition, removal, find, listing, saving. Use O(n) terminonlogy where n is the number of entries.
+For ease of reading, algorithm analysis of the choices (from Menu to whichever functions are called) will be analyzed at the end of this section.
+
+The AddressBookApplication class contains the main function, and is simply used to run the Menu class.
+The AddressBook class utilizes a list of AddressEntry objects, and has the functionality to add, remove, or sort within its list.
+The AddressEntry class is the primary object dealt with in this application, representing an Address.
+
+As for the Menu class, this class contains the given user functions. 
+
+While most algorithms are O(n) (loading, adding, removing, and searching), the sort function is highly inefficient, taking O(n^2). This is because it uses Selection Sort, as opposed to a more efficient sorting method. 
 
 ```diff
 + Section B: JavaDoc URL: 
